@@ -1,0 +1,16 @@
+{
+  "name": "statistics",
+  "version": "1.0.0",
+  "title": "مكتبة statistics للغة APL",
+  "description": "كلمات عربية إضافية للغة APL (statistics).",
+  "entry": "statistics_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "statistics"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-statistics"
+}
