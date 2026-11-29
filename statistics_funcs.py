@@ -26,7 +26,7 @@ STATISTICS_FUNCS = {
     "ميل": "statistics.linear_regression",
 }
 
-STATISTICS_PATTERN = "(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(STATISTICS_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
+STATISTICS_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(STATISTICS_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
 
 # Help text for CLI
 STATISTICS_HELP = [
@@ -51,5 +51,5 @@ STATISTICS_HELP = [
 
 # Import detection
 IMPORT_NAME = "statistics"
-IMPORT_CHECK = "statistics\."
+IMPORT_CHECK = r"statistics\."
 IMPORT_STATEMENT = "import statistics"
