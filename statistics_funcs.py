@@ -24,6 +24,7 @@ STATISTICS_FUNCS = {
     # ارتباط (Correlation) - for sequences
     "ارتباط": "statistics.correlation",
     "ميل": "statistics.linear_regression",
+    "متوسط_حسابي": "statistics.mean",
 }
 
 STATISTICS_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(STATISTICS_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("

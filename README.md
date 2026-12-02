@@ -37,6 +37,7 @@
 | `نطاق_إحصاء` | `range` | دالة |
 | `ارتباط` | `statistics.correlation` | دالة |
 | `ميل` | `statistics.linear_regression` | دالة |
+| `متوسط_حسابي` | `statistics.mean` | دالة |
 
 ## الملفات
 
