@@ -34,7 +34,6 @@
 | `تباين_مجتمع` | `statistics.pvariance` | دالة |
 | `انحراف_معياري` | `statistics.stdev` | دالة |
 | `انحراف_معياري_مجتمع` | `statistics.pstdev` | دالة |
-| `نطاق_إحصاء` | `range` | دالة |
 | `ارتباط` | `statistics.correlation` | دالة |
 | `ميل` | `statistics.linear_regression` | دالة |
 | `متوسط_حسابي` | `statistics.mean` | دالة |
